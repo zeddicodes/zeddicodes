@@ -14,6 +14,7 @@ Web, mobile & desktop apps that scale — full-stack engineering with a creative
 
 ### Selected work
 
+- **[Portfolio](https://github.com/zeddicodes/portfolio)** — personal portfolio and project showcase. `Next.js 15` · `Tailwind CSS` · `Framer Motion` · `Three.js`
 - **[Brailer](https://github.com/zeddicodes/brailer)** — deterministic design compiler. Semantic JSON in, verified SVG/PNG out; no browser, no cloud. `Rust`
 - **[HydraShare](https://github.com/zeddicodes/hydrashare)** — encrypted peer-to-peer file sharing across devices on the same network. `Rust` · `Flutter`
 - **[Ekwe](https://github.com/zeddicodes/ekwe)** — voice translation app for Android & iOS. `React Native` · `Expo`
