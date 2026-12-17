@@ -14,13 +14,13 @@ Web, mobile & desktop apps that scale — full-stack engineering with a creative
 
 ### Selected work
 
-- **[Portfolio](https://porfolio-ochre-seven.vercel.app/)** — personal portfolio and project showcase. [Live](https://porfolio-ochre-seven.vercel.app/) · [Code](https://github.com/zeddicodes/portfolio) · `Next.js 15` · `Tailwind CSS` · `Framer Motion` · `Three.js`
+- **[Portfolio](https://porfolio-ochre-seven.vercel.app/)** — personal portfolio and project showcase. [Live](https://porfolio-ochre-seven.vercel.app/) · [Code](https://github.com/zeddicodes/portfolio) · `Next.js 15` · `Tailwind CSS` · `Framer Motion`
 - **[Brailer](https://github.com/zeddicodes/brailer)** — deterministic design compiler. Semantic JSON in, verified SVG/PNG out; no browser, no cloud. `Rust`
 - **[HydraShare](https://github.com/zeddicodes/hydrashare)** — encrypted peer-to-peer file sharing across devices on the same network. `Rust` · `Flutter`
 - **[Ekwe](https://github.com/zeddicodes/ekwe)** — voice translation app for Android & iOS. `React Native` · `Expo`
-- **[NexFilms](https://github.com/zeddicodes/nexfilms)** — movie, series & animation discovery. `Next.js` · `Prisma` · `NextAuth`
-- **[IP Locator](https://github.com/zeddicodes/ip-locator)** — IP geolocation lookup on an interactive map. `React` · `Leaflet`
-- **[Color Cookies](https://github.com/zeddicodes/color-cookie)** — colour palette generator & manager. `Next.js`
+- **[NexFilms](https://github.com/zeddicodes/nexfilms)** — movie, series & animation discovery. `Next.js` · `TypeScript` · `Prisma` · `Tailwind CSS`
+- **[IP Locator](https://github.com/zeddicodes/ip-locator)** — IP geolocation lookup on an interactive map. [Live](https://euphonious-sable-affca9.netlify.app/) · `React` · `TypeScript` · `Leaflet`
+- **[Color Cookies](https://github.com/zeddicodes/color-cookie)** — colour palette generator & manager. [Live](https://color-cookie-app.netlify.app) · `React` · `Vite` · `Tailwind CSS`
 
 ### Through Zeddicodes
 
@@ -34,4 +34,4 @@ Web, mobile & desktop apps that scale — full-stack engineering with a creative
 
 ### Find me
 
-[Organization](https://github.com/zeddi-codes) · [LinkedIn](https://www.linkedin.com/in/odugu-chinagorom) · [X](https://x.com/nexGenCodes) · [Instagram](https://www.instagram.com/zeddicodes)
+[Portfolio](https://porfolio-ochre-seven.vercel.app/) · [Organization](https://github.com/zeddi-codes) · [LinkedIn](https://www.linkedin.com/in/odugu-chinagorom) · [X](https://x.com/zeddicodes) · [Instagram](https://www.instagram.com/zeddicodes)
